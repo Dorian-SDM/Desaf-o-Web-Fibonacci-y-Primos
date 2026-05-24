@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío Web: Fibonacci y Primos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Matemáticas que resuelven problemas</h1>
+    <p>Fibonacci y Números Primos en la vida real</p>
+  </header>
+
+  <section id="contexto">
+    <h2>Contexto del problema</h2>
+    <p>Este proyecto muestra cómo la serie de Fibonacci puede aplicarse en un plan de ahorro progresivo y cómo los números primos pueden servir en seguridad básica.</p>
+  </section>
+
+  <section id="algoritmo">
+    <h2>Explicación del algoritmo</h2>
+    <p>La serie de Fibonacci se calcula sumando los dos números anteriores. Los números primos son aquellos que solo se dividen entre 1 y sí mismos.</p>
+  </section>
+
+  <section id="formulario">
+    <h2>Simulación</h2>
+    <form>
+      <label for="meses">Número de meses para ahorro Fibonacci:</label>
+      <input type="number" id="meses" min="1">
+      <button type="button" onclick="calcularAhorro()">Calcular ahorro</button>
+    </form>
+
+    <form>
+      <label for="numero">Verificar si un número es primo:</label>
+      <input type="number" id="numero" min="1">
+      <button type="button" onclick="verificarPrimo()">Verificar</button>
+    </form>
+  </section>
+
+  <section id="resultado">
+    <h2>Resultados</h2>
+    <div id="salida"></div>
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>La matemática ayuda a resolver problemas reales: el ahorro progresivo con Fibonacci motiva a incrementar depósitos poco a poco, y los números primos fortalecen la seguridad en claves.</p>
+  </section>
+
+  <footer>
+    <p>Repositorio: <a href="#">GitHub</a> | Página publicada: <a href="#">GitHub Pages</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
